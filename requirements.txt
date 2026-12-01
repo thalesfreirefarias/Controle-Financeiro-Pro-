@@ -4,3 +4,7 @@ pandas
 numpy
 openpyxl
 plotly
+
+streamlit
+plotly
+pandas
