@@ -1,116 +1,136 @@
 # 💰 Controle Financeiro Pro 2.0
 
-![Version](https://img.shields.io/badge/version-0.1.0-blue)
-![Python](https://img.shields.io/badge/Python-3.x-3776AB)
-![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-150458)
-![Excel](https://img.shields.io/badge/Excel-Dashboard-217346)
-![Status](https://img.shields.io/badge/Status-In%20Development-orange)
+### Financial Analytics | Business Intelligence | Process Automation
 
-## 📌 Project Overview
+A personal finance management project combining financial expertise, data analytics, process automation and software development.
 
-Controle Financeiro Pro 2.0 is a personal finance analytics solution designed to transform financial transactions into actionable insights through data processing, automation, and interactive dashboards.
+## 🚀 Live Application
 
-The project combines Python, financial analytics, Business Intelligence, and software engineering principles to develop a scalable financial management solution.
+[Access the Streamlit Application](https://apdpxckaejp3cesazzsxa6.streamlit.app/)
 
-## 📊 Dashboard Features
+[Download the Excel Dashboard](https://github.com/thalesfreirefarias/Controle-Financeiro-Pro-/raw/main/output/Controle_Financeiro_Pro_V1.xlsx)
+
+## 🎯 Business Problem
+
+Managing personal finances through manual spreadsheets can make it difficult to monitor expenses, identify spending patterns and evaluate financial performance.
+
+This project aims to simplify financial management through automated calculations, structured data and interactive dashboards.
+
+## 💡 Proposed Solution
+
+The project combines two approaches:
+
+- **Excel Dashboard:** automated financial reporting and interactive indicators.
+- **Web Application:** financial analytics using Python and Streamlit.
+
+## 📊 Financial Indicators
 
 - Total income
 - Total expenses
 - Monthly balance
 - Savings rate
-- Income vs. expenses chart
 - Expenses by category
 - Annual financial performance
 - Cumulative annual balance
-- Dynamic month and year filters
-- Automatic financial calculations
-- Editable transaction table with data validation
 
-## 🖼️ Dashboard Preview
-
-![Dashboard Visual Concept](assets/dashboard_preview.png)
-
-*Enhanced visual concept of the Excel dashboard.*
-
-## 🛠️ Technologies
+## 🛠️ Technology Stack
 
 | Technology | Purpose |
 |---|---|
-| Python | Automation and business logic |
-| Pandas | Data processing and validation |
-| OpenPyXL | Excel automation and visualization |
+| Python | Business logic and automation |
+| Pandas | Data processing and analysis |
+| Streamlit | Interactive web application |
+| OpenPyXL | Excel automation |
+| Microsoft Excel | Financial dashboards |
 | Google Colab | Development environment |
 | GitHub API | Automated file publishing |
-| Microsoft Excel | Interactive financial dashboard |
 | Git & GitHub | Version control |
 
 ## 🏗️ Data Pipeline
 
-Financial Transactions → Data Validation → Data Processing → Financial KPIs → Excel Dashboard → GitHub Publishing
+Financial Transactions
+→ Data Validation
+→ Data Processing
+→ Financial KPIs
+→ Dashboard
+→ Business Insights
 
 ## 📂 Project Structure
 
-- notebooks/ — Development notebooks
-- data/ — Sample financial datasets
-- output/ — Generated Excel workbooks
-- src/ — Future application modules
-- assets/ — Visual resources
-- docs/ — Project documentation
-- tests/ — Future automated tests
+    Controle-Financeiro-Pro-/
+    ├── assets/
+    ├── data/
+    ├── docs/
+    ├── notebooks/
+    ├── output/
+    ├── src/
+    ├── tests/
+    ├── requirements.txt
+    └── README.md
 
 ## 📈 Sample Financial Results
 
-| Financial Indicator | Result |
+| Indicator | Result |
 |---|---:|
 | Total Income | BRL 5,800.00 |
 | Total Expenses | BRL 2,020.00 |
 | Monthly Balance | BRL 3,780.00 |
 | Savings Rate | 65.17% |
 
-All financial data used in this project is fictional and intended for demonstration purposes.
+All financial data used in this example is fictional and intended for demonstration purposes.
 
-## 📥 Download and Usage
+## 📥 How to Use
 
-[Download the Excel Dashboard — v0.1.0](https://github.com/thalesfreirefarias/Controle-Financeiro-Pro-/raw/main/output/Controle_Financeiro_Pro_V1.xlsx)
+### Web Application
+
+1. Access the Streamlit application.
+2. Explore the available financial indicators.
+3. Analyze financial performance.
+
+### Excel Dashboard
 
 1. Download the Excel workbook.
-2. Open the file in Microsoft Excel.
-3. Access the Lançamentos worksheet.
-4. Add or edit financial transactions.
-5. Select the desired month and year on the Dashboard.
+2. Open the Lançamentos worksheet.
+3. Add or edit financial transactions.
+4. Select the desired month and year.
+5. Explore the automatically calculated indicators.
 
-Financial indicators and charts are automatically recalculated by Excel.
+## 🗺️ Development Roadmap
 
-## 🚀 Development Roadmap
+### Delivered
 
 - [x] Excel workbook architecture
 - [x] Financial dataset creation
 - [x] Data cleaning and validation
 - [x] Financial KPI calculations
 - [x] Interactive Excel dashboard
-- [x] Dynamic financial charts
 - [x] GitHub API integration
+- [x] Initial Streamlit application
+
+### Future Improvements
+
 - [ ] Budget management
 - [ ] Financial goals tracking
-- [ ] Streamlit web application
 - [ ] PostgreSQL database integration
-- [ ] Supabase authentication
-- [ ] Cloud deployment
+- [ ] User authentication
 - [ ] Automated testing
+- [ ] Advanced financial analytics
 
-## 🔐 Security
+## 🔐 Security and Data Privacy
 
-GitHub authentication is managed through Google Colab Secrets. Access tokens are not hardcoded into the source code.
+- Fictional financial data for demonstration.
+- Access tokens managed through Google Colab Secrets.
+- Credentials should never be hardcoded into source code.
 
-## 🎯 Project Objectives
+## 💼 Professional Competencies
 
-This project demonstrates practical skills in:
+This project demonstrates practical knowledge in:
 
-- Data Analytics
-- Business Intelligence
+- Business Analytics
 - Financial Analytics
-- Data Quality
+- Business Intelligence
 - Process Automation
+- Data Quality
 - Data Visualization
 - API Integration
 - Software Engineering
@@ -119,12 +139,14 @@ This project demonstrates practical skills in:
 
 **Thales Freire Farias**
 
-Data Analytics | Financial Services | Business Intelligence
+Business Analytics | Process Automation | Business Intelligence
 
-MBA in Software Engineering — USP/ESALQ
+MBA in Software Engineering — USP
 
-[GitHub Profile](https://github.com/thalesfreirefarias)
+[LinkedIn](https://www.linkedin.com/in/thalesfreirefarias/)
+
+[GitHub](https://github.com/thalesfreirefarias)
 
 ---
 
-Developed as a continuous learning and professional portfolio project.
+Developed as a professional portfolio project, combining financial expertise with technology and data-driven solutions.
