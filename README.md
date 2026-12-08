@@ -122,6 +122,35 @@ All financial data used in this example is fictional and intended for demonstrat
 - Access tokens managed through Google Colab Secrets.
 - Credentials should never be hardcoded into source code.
 
+- ## 🚀 Atualização — Versão 2.0 Alpha | 08/12/2026
+
+### Funcionalidades implementadas
+
+- Dashboard com indicadores financeiros automáticos.
+- Cadastro de receitas e despesas.
+- Categorias dinâmicas e personalizadas.
+- Filtros por mês e ano.
+- Data individual das movimentações.
+- Histórico de lançamentos.
+- Exclusão de movimentações.
+- Gráfico de despesas por categoria.
+- Formatação monetária brasileira.
+- Deploy no Streamlit Cloud.
+
+### Próximas etapas
+
+- Integração com PostgreSQL via Supabase.
+- Armazenamento permanente dos dados.
+- Edição de movimentações.
+- Exportação de relatórios para Excel.
+- Validação completa da versão 2.0.
+
+### Status do projeto
+
+Versão Alpha publicada e operacional, com armazenamento temporário durante a sessão.
+
+🔗 [Acessar o aplicativo](https://apdpxckaejp3cesazzsxa6.streamlit.app/)
+
 ## 💼 Professional Competencies
 
 This project demonstrates practical knowledge in:
@@ -146,6 +175,7 @@ MBA in Software Engineering — USP
 [LinkedIn](https://www.linkedin.com/in/thalesfreirefarias/)
 
 [GitHub](https://github.com/thalesfreirefarias)
+
 
 ---
 
