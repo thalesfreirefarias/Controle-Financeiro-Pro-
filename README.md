@@ -2,6 +2,7 @@
 
 ### Financial Analytics | Business Intelligence | Process Automation
 
+
 A personal finance management project combining financial expertise, data analytics, process automation and software development.
 
 ## 🚀 Live Application
